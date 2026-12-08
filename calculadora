@@ -1,0 +1,20 @@
+num1 = int(input("fale um numero: "))
+num2 = int(input("fale outro numero: "))
+sinal = input("fale um sinal de para a conta: ")
+resultado1 = num1 + num2
+resultado2 = num1 - num2
+resultado3 = num1 * num2
+resultado4 = num1 / num2
+resultado5 = num1 % num2
+if sinal == "+":
+ print(f"a adiçao deu: {resultado1}")
+if sinal == "-":
+  print(f"a subtraçao deu: {resultado2}")
+if sinal == "*":
+  print(f"vezes deu: {resultado3}")
+if sinal == "/":
+  print(f"a divizao deu: {resultado4}")
+if sinal == "%":
+  print(f"o resto da divisao deu: {resultado5}")
+else:
+  print("so numero")
